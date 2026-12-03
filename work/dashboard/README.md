@@ -1,5 +1,5 @@
-# dashboard/
+# Dashboard Preclass
 
-- `dashboard.png` (hoặc `dashboard.pdf`): ảnh chụp toàn bộ dashboard, **bắt buộc**.
-- Nguồn, chọn một: link Google Sheets hoặc Looker Studio (để quyền xem) ghi trong `2-metrics-dashboard.md`; hoặc file `.xlsx`; hoặc file `.html`.
-- File nguồn **chỉ chứa bảng đã tổng hợp**, không dán data gốc hay chữ người học vào.
+**[AI hỗ trợ]** [Ảnh dashboard đầy đủ](dashboard.png) và [Excel chứa bảng tổng hợp](dashboard.xlsx). Số liệu theo giờ Việt Nam, cửa sổ chung 07/10–29/11/2026, riêng Sổ 17–29/11/2026.
+
+Tái tạo từ gốc bằng `python -X utf8 work/ve_dashboard.py` với Python, matplotlib và openpyxl. Công thức và mẫu số ở [Chặng 2](../2-metrics-dashboard.md).
