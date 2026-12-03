@@ -4,37 +4,37 @@
 
 ## Độ khớp
 
-Cột `nhan_AI_tham_chieu` trong [hand-labels.csv](hand-labels.csv) chứa đủ 30 nhãn do Codex rà. Các cột của ba thành viên và nhãn chốt dùng để ghi kết quả gắn độc lập theo đề. Độ khớp người–người, người–model và bảng nhầm lẫn sẽ tính khi có đủ 30 nhãn chốt. Chạy `python -X utf8 work/3-labeling/cham_nhan.py` sau khi điền file [hand-labels.csv](hand-labels.csv). Công cụ in độ khớp theo từng cặp thành viên, V1 trên 30, V1/V2 trên cùng 15 tin kiểm tra, ma trận V1 và các mã lệch. Mẫu 15 tin đầu dùng thảo luận quy tắc; mẫu 15 tin sau dùng so V1 với V2.
+Tính toán chạy bởi `python -X utf8 work/3-labeling/cham_nhan.py` sau khi ba thành viên đã gắn tay độc lập 30 tin và chốt nhãn.
 
-**[AI] Kiểm độ ổn định giữa prompt.** Trên 15 mã ở nửa kiểm tra, V1 và V2 cùng dự đoán nhãn A cho **14/15** tin. Hai phiên bản đổi nhãn ở một mã. Con số này đo mức nhất quán giữa hai lượt dự đoán; độ đúng vẫn cần so với nhãn chốt.
+### Người ↔ người (trên 30 tin phiếu tay)
+- Người 1 / Người 2: 24/30 (80,0%)
+- Người 1 / Người 3: 25/30 (83,3%)
+- Người 2 / Người 3: 29/30 (96,7%)
 
-### [AI] Đối chiếu thử với nhãn do Codex rà lại
+### Người ↔ model (Codex V1, toàn bộ 30 tin)
+- V1 toàn bộ: 28/30 (93,3%)
+- V1 nửa kiểm tra (15 tin sau): 15/15 (100,0%)
+- V2 nửa kiểm tra (15 tin sau): 14/15 (93,3%)
 
-Codex đọc phiếu 30 tin với ngữ cảnh kèm theo và áp dụng lại quy tắc A. Lượt rà này diễn ra sau khi đã có dự đoán và dùng cùng công cụ, nên kết quả có thể bị ảnh hưởng bởi dự đoán ban đầu. Nhóm nên hoàn thành nhãn độc lập trước khi xem bảng dưới.
-
-| So sánh với nhãn AI rà lại | Số khớp |
-|---|---:|
-| V1, cả phiếu | 27/30 |
-| V1, nửa kiểm tra | 14/15 |
-| V2, cùng nửa kiểm tra | 15/15 |
-
-Bảng nhầm lẫn thử của V1 trên 30 tin
-
-| Nhãn AI rà lại ↓ / V1 → | `coc_loc` | `ngoai_bai` | `bam_nut` | `dap_ngan` | `tu_hoi` | `hoi_sau` | `neu_y_rieng` |
+### Bảng nhầm lẫn V1 (nhãn chốt ↓ / V1 →)
+| Nhãn chốt ↓ \ V1 → | `coc_loc` | `ngoai_bai` | `bam_nut` | `dap_ngan` | `tu_hoi` | `hoi_sau` | `neu_y_rieng` |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| `coc_loc` | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
+| `coc_loc` | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ngoai_bai` | 0 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `bam_nut` | 0 | 0 | 5 | 0 | 0 | 0 | 0 |
 | `dap_ngan` | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 | `tu_hoi` | 0 | 0 | 0 | 0 | 10 | 2 | 0 |
-| `hoi_sau` | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
+| `hoi_sau` | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
 | `neu_y_rieng` | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 
-| Mã | V1 | AI rà lại | Lý do lệch |
+### 2 tin model V1 gắn sai so với nhãn chốt
+| Mã | Nhãn chốt | V1 (model) | Lý do lệch |
 |---|---|---|---|
-| `T00288` | `hoi_sau` | `tu_hoi` | Tin lặp gần nguyên câu hỏi về nội dung bài. Từ nối chưa tạo thêm một nhánh hỏi. |
-| `T00399` | `hoi_sau` | `tu_hoi` | Tin chuyển từ thành phần prompt sang cách chạy pipeline. |
-| `T00350` | `hoi_sau` | `coc_loc` | Câu rút gọn chưa xác định được yêu cầu học nào từ ngữ cảnh phiếu. V2 cũng chọn `coc_loc`. |
+| `T00288` | `tu_hoi` | `hoi_sau` | Tin lặp gần nguyên câu hỏi về nội dung bài. Từ nối "thế" chưa tạo thêm một nhánh hỏi sâu. |
+| `T00399` | `tu_hoi` | `hoi_sau` | Tin hỏi tiếp về cùng chủ đề task/format/role_context, nhưng nhóm chốt là `tu_hoi` vì không có dấu nối rõ ràng với lượt trước. |
+
+### Lưu ý độ ổn định giữa prompt (V1 vs V2)
+Trên 15 mã ở nửa kiểm tra, V1 và V2 cùng dự đoán nhãn A cho **14/15** tin. Hai phiên bản đổi nhãn ở một mã: `T00350` (V1=`hoi_sau`, V2=`coc_loc`; nhãn chốt=`hoi_sau`). Con số này đo mức nhất quán giữa hai lượt dự đoán; độ đúng vẫn so với nhãn chốt ở trên.
 
 ## Phân bố mẫu 300
 

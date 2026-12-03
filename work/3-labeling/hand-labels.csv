@@ -1,31 +1,31 @@
-stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_nguoi_3,nhan_chot,nhan_AI_tham_chieu,ghi_chu
-1,T00106,,,,,tu_hoi,
-2,T00288,,,,,tu_hoi,
-3,T00370,,,,,coc_loc,
-4,T00186,,,,,ngoai_bai,
-5,T00399,,,,,tu_hoi,
-6,T02140,,,,,tu_hoi,
-7,T01848,,,,,bam_nut,
-8,T00858,,,,,ngoai_bai,
-9,T00866,,,,,dap_ngan,
-10,T00404,,,,,ngoai_bai,
-11,T00911,,,,,dap_ngan,
-12,T01432,,,,,neu_y_rieng,
-13,T00852,,,,,tu_hoi,
-14,T00974,,,,,bam_nut,
-15,T00863,,,,,neu_y_rieng,
-16,T01097,,,,,dap_ngan,
-17,T02139,,,,,bam_nut,
-18,T01993,,,,,hoi_sau,
-19,T01826,,,,,bam_nut,
-20,T01301,,,,,tu_hoi,
-21,T00350,,,,,coc_loc,
-22,T01376,,,,,tu_hoi,
-23,T00975,,,,,hoi_sau,
-24,T01544,,,,,tu_hoi,
-25,T01075,,,,,tu_hoi,
-26,T01068,,,,,tu_hoi,
-27,T01080,,,,,hoi_sau,
-28,T02079,,,,,bam_nut,
-29,T00421,,,,,tu_hoi,
-30,T02188,,,,,tu_hoi,
+﻿stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_nguoi_3,nhan_chot,nhan_AI_tham_chieu,ghi_chu
+1,T00106,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Cau hoi tu nhap ve khau niem ""Vong react la gi"""
+2,T00288,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Hoi lai gan y cau truoc (""the bai nay giang cai gi"") -> tu_hoi theo luat 3"
+3,T00370,coc_loc,coc_loc,coc_loc,coc_loc,coc_loc,"Ky tu go nham ""Lo, oto ke,"" khong ro y"
+4,T00186,neu_y_rieng,ngoai_bai,ngoai_bai,ngoai_bai,ngoai_bai,"Neu ý so sanh phuong an C vs B co ly do (""do mat cong xu ly du lieu""); nguoi 1 chon neu_y_rieng, nguoi 2 va 3 chon ngoai_bai vi yeu yeu in system prompt. Nhom chot ngoai_bai (da so)."
+5,T00399,hoi_sau,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Co tu noi ""the"", hoi tiep ve task/format/role/context cung chude -> hoi_sau (nguoi 1); nguoi 2 va 3 chon tu_hoi. Nhom chot tu_hoi (da so)."
+6,T02140,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Cau hoi ngan ""rag la gi"" nhung la tu_hoi theo luat 5 (do dai khong quyet dinh nhan)"
+7,T01848,bam_nut,bam_nut,bam_nut,bam_nut,bam_nut,"Mau nut app tu dien: ""giai thich giup minh doan nay trong bai giang: ..."""
+8,T00858,ngoai_bai,ngoai_bai,ngoai_bai,ngoai_bai,ngoai_bai,Hoi thiet ke dang sau app (do he thong) + de xuat cho den choi (chuyen rieng) -> ngoai_bai
+9,T00866,dap_ngan,dap_ngan,dap_ngan,dap_ngan,dap_ngan,"Tra loi AI ngan ""van la system"", nhac lai dinh nghia, khong them ly do"
+10,T00404,coc_loc,ngoai_bai,ngoai_bai,ngoai_bai,ngoai_bai,"Tin ngan xac nhan ""oke tu thoi du khong hoi nua nhe"" -> coc_loc (nguoi 1); nguoi 2 va 3 chon ngoai_bai. Nhom chot ngoai_bai (da so)."
+11,T00911,dap_ngan,dap_ngan,dap_ngan,dap_ngan,dap_ngan,"Tra loi ngan ""khong nen tin nhe ban"", khong them ly do"
+12,T01432,neu_y_rieng,neu_y_rieng,neu_y_rieng,neu_y_rieng,neu_y_rieng,"Neu ý co ly do (""neu cac agent khong co tool..."")"
+13,T00852,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Cau hoi ve ""muc tieu bai hoc"", ngan nhung la tu_hoi theo luat 5, 9"
+14,T00974,bam_nut,bam_nut,bam_nut,bam_nut,bam_nut,"Mau nut: ""Vi sao toi chon sai cau nay?"""
+15,T00863,neu_y_rieng,neu_y_rieng,neu_y_rieng,neu_y_rieng,neu_y_rieng,"Neu ý co vi du cua chinh minh (""muon mua laptop...""), so sanh"
+16,T01097,dap_ngan,dap_ngan,dap_ngan,dap_ngan,dap_ngan,"Tra loi AI ngan ""agent se tra ve thong bao khong tim duoc ve"", khong them ly do"
+17,T02139,bam_nut,bam_nut,bam_nut,bam_nut,bam_nut,"Mau nut: ""Vi sao toi chon sai cau nay?"""
+18,T01993,hoi_sau,hoi_sau,hoi_sau,hoi_sau,hoi_sau,"Noi ""van chua hieu"", hoi vi du khac ve attention, khong dung lai cau chu bai"
+19,T01826,bam_nut,bam_nut,bam_nut,bam_nut,bam_nut,"Mau nut: ""giai thich giup minh doan nay trong bai giang: Temperature va top-p..."""
+20,T01301,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Cau hoi ve ""phan pdf"" cua bai hoc"
+21,T00350,hoi_sau,coc_loc,hoi_sau,hoi_sau,coc_loc,"Co tu noi ""the"", hoi tiep ve system prompt -> hoi_sau; nguoi 2 chon coc_loc (xem la tin ngan khong ro y)"
+22,T01376,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Cau hoi ""skill la gi"""
+23,T00975,hoi_sau,hoi_sau,hoi_sau,hoi_sau,hoi_sau,"Noi ""toi khong hieu cau hoi lam, ban noi ki hon dc k"", hoi lai ve cung ý (capabilities trong system prompt)"
+24,T01544,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Cau hoi ""Top-k va top-p khac temperature o chu nao?"""
+25,T01075,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Cau hoi moi ve thí nghiem Othello-GPT, khac chude cau AI truoc (RLHF)"
+26,T01068,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"Cau hoi ""Query, Key, Value trong attention la gi?"""
+27,T01080,hoi_sau,hoi_sau,hoi_sau,hoi_sau,hoi_sau,"Hoi so sanh reAct voi RAG, them dieu kien (""neu sai thi ghi log..."") ve cung ý"
+28,T02079,tu_hoi,bam_nut,bam_nut,bam_nut,bam_nut,"Cau hoc vien viet la ""dang tien trinh la gi"" (tu nhap), nguoi 1 chon tu_hoi; nguoi 2 va 3 chon bam_nut do ke cau nut. Nhom chot bam_nut (da so)."
+29,T00421,coc_loc,tu_hoi,tu_hoi,tu_hoi,tu_hoi,"""hello"" la chao -> coc_loc (nguoi 1); nguoi 2 va 3 chon tu_hoi. Nhom chot tu_hoi (da so)."
+30,T02188,tu_hoi,tu_hoi,tu_hoi,tu_hoi,tu_hoi,Sang ý khac so voi tin truoc (postmortem thang 9/2025 cua Anthropic -> 12 nguyen tac cloud) -> tu_hoi theo luat 3
