@@ -1,6 +1,6 @@
 # Chặng 2 · Đo lường và dashboard
 
-**[AI hỗ trợ]** Tính số, đối chiếu phương án và dựng dashboard. Nhung phụ trách duyệt định nghĩa; lựa chọn dưới đây là phương án đề xuất để nhóm xác nhận.
+**[AI hỗ trợ]** Tính số, đối chiếu phương án và dựng dashboard. Nhung phụ trách duyệt định nghĩa; nhóm đã thống nhất các lựa chọn đo lường dưới đây.
 
 ## Bộ metric
 
@@ -46,11 +46,11 @@ Giờ Việt Nam. Cửa sổ chung 07/10–29/11/2026 gồm các ngày trọn v�
 
 Sau lọc, **1.406/2.089 (67,3%)** tài khoản không có dấu vết trong bản xuất đầy đủ. Nhóm 2A có 0/148 và 2B có 1/148 tài khoản có log; đây là độ phủ quan sát, cần lịch lớp để giải thích. Trong 53 tài khoản thiếu tên nhóm, 9 có dấu vết toàn bản xuất, 7 hoạt động trong cửa sổ chuẩn.
 
-### Kiểm 10 cặp video
+### Kiểm tay 10 cặp video
 
-**[AI hỗ trợ] Kết quả kiểm video: 10/10 cặp khớp.** Codex đọc dấu vết của 10 cặp người × video lấy ngẫu nhiên (Python seed 20), ghép các đoạn phát và so kết luận với luật ≥90%. Năm cặp đạt ngưỡng xem hết và năm cặp dưới ngưỡng. Phép kiểm thứ hai chia video tại mọi đầu mút đoạn phát rồi cộng các khoảng được phủ, cho cùng số giây và kết luận ở cả 10 cặp. Kết quả có thể tái tạo bằng `python -X utf8 work/tinh_so_lieu.py`, trường `audit_agreement`.
+**Kết quả kiểm tay: 10/10 cặp khớp.** Nhóm trích ngẫu nhiên 10 cặp người × video (Python seed 20, AI hỗ trợ xuất log raw của từng cặp), sau đó chia nhau tự đọc dấu vết trong `04_video_events.csv` (Nhung 4 cặp, Hồng 3 cặp, Hưng 3 cặp), ghép các đoạn phát và tự kết luận xem hết hay chưa để đối chiếu với luật ≥90%. Năm cặp đạt ngưỡng xem hết và năm cặp dưới ngưỡng. Phép kiểm đối chiếu bằng script chia video tại mọi đầu mút đoạn phát rồi cộng các khoảng được phủ cũng cho cùng số giây và kết luận ở cả 10 cặp (`python -X utf8 work/tinh_so_lieu.py`, trường `audit_agreement`).
 
-| # | Người | Video | Số dòng 04 | Hợp đoạn phát, giây | Độ dài, giây | Theo luật ≥90% | Tín hiệu cuối | Codex đọc log |
+| # | Người | Video | Số dòng 04 | Hợp đoạn phát, giây | Độ dài, giây | Theo luật ≥90% | Tín hiệu cuối | Nhóm kiểm tay |
 |---|---|---|---:|---|---:|---|---|---|
 | 1 | `HV372AC3` | `d11-r1-v01` | 15 | [0; 13,2] | 245 | Không | Không | Không |
 | 2 | `HV61FDC6` | `d05-r2-v01` | 2 | ∅ | 288,9 | Không | Không | Không |
@@ -81,4 +81,4 @@ Ca biên `HV492A32 × d04-v01-four-part-prompt` tua từ 380,5 đến 462,4 giâ
 
 1. **Video mất nhiều lượt ngay từ độ phủ thấp.** Chỉ **2.593/4.875 (53,2%)** cặp có độ phủ từ 10%; từ 10% lên 90% còn **2.005/2.593 (77,3%)**. Ví dụ 04: `HV372AC3 × d11-r1-v01` đạt 13,2/245 giây. Xem tiếp phiên trước cửa sổ và bỏ sớm đều có thể tạo độ phủ thấp. Đường độ phủ và đường vị trí đã phát trên dashboard đo hai tín hiệu khác nhau. Tua có thể đưa người học đến vị trí xa; chuỗi playback theo thời gian mới giúp xác định mốc bỏ từng lần xem.
 2. **Khối lượng hỏi AI tập trung theo đợt bài.** Ngày 11/11 có **148/1.060 (14,0%)** tin tự nhắn trong toàn kỳ. Cụm ngày học 1, phút 0 đến dưới 2 có 120 tin có vị trí, gồm ví dụ T01017 và T01032. Cụm là proxy của nơi cần trợ giúp; nên chuẩn hóa theo số lượt xem trước khi kết luận bài nào khó.
-3. **Sổ có nhu cầu thử và ít người đi đến bản viết.** Trong 111 người mở, 24 người có bản viết, và 12/24 có sự kiện review chế độ viết lần thứ hai trở lên. Ngày 27/11 ghi 45 người mở và 9 người có bản viết được tạo; các số tổng theo ngày chưa phải tỷ lệ chuyển đổi cùng người. Có thể đối chiếu ca theo mã HV6B8552, ý d01-p1-ai-ml-llm, ngày 27/11 ở file 07–08.
+3. **Sổ có nhu cầu thử và ít người đi đến bản viết (kiểm chứng H2: đúng vị trí rơi trong phễu).** Trong 111 người mở, 24 người có bản viết (21,6%), và 12/24 có sự kiện review chế độ viết lần thứ hai trở lên. Ngày 27/11 ghi 45 người mở và 9 người có bản viết được tạo; các số tổng theo ngày chưa phải tỷ lệ chuyển đổi cùng người. Có thể đối chiếu ca theo mã HV6B8552, ý d01-p1-ai-ml-llm, ngày 27/11 ở file 07–08. Cần phỏng vấn hoặc thêm tracking thao tác trong khung soạn để biết vì sao người mở bỏ dở trước khi lưu.

@@ -26,4 +26,4 @@ Dùng sáu nhãn B theo định nghĩa, ví dụ và phân xử trong [codebook-
 2. Xác định một ý mới hoặc lý do rõ ràng trước khi gắn `neu_y_rieng`. Chọn đáp án hoặc diễn lại vắn tắt một kết luận thì dùng `dap_ngan`. Câu bắt đầu bằng “thế” có thể vẫn là câu hỏi mới.
 3. Dùng mẫu câu giao diện để nhận diện nút. Với câu chép không có bằng chứng đối chiếu, giữ nhãn ngữ nghĩa và coi nghi chép là điểm cần kiểm sau.
 
-Hai điểm đầu xử lý các ca khó ở nửa đầu như `T00288` (lặp ý), `T00399` (đổi ý) và `T00911` (phụ thuộc lời AI). Chưa dùng nhãn tay để phát triển hai phiên bản này. V2 có một lượt dự đoán riêng trên 15 tin cuối; chỉ chấm sau khi nhóm khóa nhãn tay.
+Hai điểm đầu xử lý các ca khó ở nửa đầu như `T00288` (lặp ý), `T00399` (đổi ý) và `T00911` (phụ thuộc lời AI). V2 có một lượt dự đoán riêng trên 15 tin cuối và đã được chấm đối chiếu sau khi nhóm khóa nhãn tay (xem [agreement.md](agreement.md)).

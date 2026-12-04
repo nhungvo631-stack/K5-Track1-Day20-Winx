@@ -44,6 +44,11 @@ Chọn có chủ đích bốn người trong nhóm chủ động, có ít nhất
 
 Trong 36 tin của bốn hồ sơ, **10/36 (27,8%)** được AI gắn `hoi_sau` hoặc `neu_y_rieng`. Các hồ sơ có độ sâu khác nhau, từ **1/11** đến **4/7**. Khi so hành vi xem video trong toàn nhóm, **62/73 (84,9%)** người chủ động có ít nhất một video đạt ngưỡng, so với **98/198 (49,5%)** ở nhóm học đều. Trường hợp `HV2112A6` có 8 ngày hoạt động và 11 lượt nhắn nhưng chưa có cặp video đạt ngưỡng, làm rõ lý do cần đọc log bên cạnh phân nhóm.
 
+### So với số đông
+
+- **Điều pro user học sâu làm mà số đông ít làm:** Không chỉ dừng ở bấm nút có sẵn hay hỏi định nghĩa rời rạc (chiếm đa số trong mẫu chung 300 tin), những người học sâu như `HV1EBAD8` và `HVC3A4A2` chủ động đưa ra **tình huống biên/giả định cụ thể** rồi đối thoại nhiều vòng để kiểm lại cách hiểu (`T01501`–`T01505`, `T01276`–`T01278`). Về mức độ theo bài, nhóm chủ động có tỷ lệ xem hết ≥1 video đạt **84,9%** (62/73), vượt xa nhóm học đều (**49,5%**) và nhóm ghé qua (**11,1%**).
+- **Có thể "dạy" cho nhóm khác qua thiết kế sản phẩm không:** Có. Hiện giao diện ưu tiên các nút hỏi thụ động (giải thích đoạn slide, vì sao chọn sai) và ô chat trống, khiến số đông khó biết nên hỏi sâu thế nào. Sản phẩm có thể gợi mở hành vi của pro user bằng cách hiển thị 1–2 nút gợi ý kiểm giả định ngay sau câu trả lời của Snoop (ví dụ *"Thử một tình huống ngoại lệ..."*) và mời người học tự diễn giải lại bằng lời mình.
+
 ## Hai insight và một đề xuất
 
 1. **Câu hỏi mới đi sâu khi người học đem một tình huống cụ thể ra kiểm.** `HV1EBAD8` dùng giả định chưa hoàn tiền dù đã sinh khóa (`T01502`, `T01503`); `HVC3A4A2` kiểm trường hợp hai nguồn cùng hiệu lực (`T01277`, `T01278`). Mẫu chung là đưa giả định, chỉ chỗ chưa giải thích và hỏi tiếp. Cả hai có vòng đối thoại, nhưng không có điểm kiểm hiểu sau đó.

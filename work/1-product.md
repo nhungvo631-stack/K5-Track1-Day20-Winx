@@ -28,12 +28,12 @@ Bản đồ dưới đây đối chiếu thao tác trong hướng dẫn với b�
 
 Core job của người học là đến buổi lớp với nền tảng để tự giải thích và áp dụng ý chính của bài.
 
-| Phạm vi | Core action | Sự kiện giá trị mong muốn | Dấu vết hiện có |
+| Phạm vi | Core action | Sự kiện giá trị mong muốn | Vì sao không phải chỉ là thao tác & dấu vết hiện có |
 |---|---|---|---|
-| Preclass | Người học chuẩn bị một bài, tự giải thích đúng ý chính bằng lời mình trước buổi lớp. | Người học áp dụng đúng ý chính vào một câu kiểm hiểu mới trước lớp. | Proxy: xem ≥90% độ phủ một video hoặc lưu bản diễn giải trong Sổ. |
-| Video | Người học theo hết phần cốt lõi của một bài và dùng được ý chính khi gặp câu hỏi. | Trả lời đúng một câu kiểm hiểu mới về bài sau khi xem. | Hợp đoạn đã phát để đo độ phủ; thiếu đáp án câu kiểm hiểu. |
-| Trợ giảng AI | Người học nêu chỗ vướng cụ thể và giải thích được cách giải quyết sau khi hỏi. | Xác nhận hiểu qua câu áp dụng tiếp theo hoặc tự diễn giải lại có lý do. | Tin hỏi đào sâu và nêu ý riêng là proxy; một câu AI gửi là output. |
-| Sổ hiểu bài | Người học diễn giải một ý của bài, nhận góp ý, sửa và tự nhớ lại được ý đó. | Diễn giải và áp dụng đúng ý khi ôn lại. | Bản viết, số lần review, một số bản ôn; chưa có thang chấm chung. |
+| Preclass | Người học chuẩn bị một bài, tự giải thích đúng ý chính bằng lời mình trước buổi lớp. | Người học áp dụng đúng ý chính vào một câu kiểm hiểu mới trước lớp. | "Mở app" chỉ là thao tác vào hệ thống, chưa chứng minh có học. Proxy hiện có: xem ≥90% độ phủ một video hoặc lưu bản diễn giải trong Sổ. |
+| Video | Người học theo hết phần cốt lõi của một bài và dùng được ý chính khi gặp câu hỏi. | Trả lời đúng một câu kiểm hiểu mới về bài sau khi xem. | "Mở video" hay để video chạy là output (có thể bỏ tab hoặc tua). Hiện hợp đoạn đã phát để đo độ phủ; còn thiếu đáp án câu kiểm hiểu. |
+| Trợ giảng AI | Người học nêu chỗ vướng cụ thể và giải thích được cách giải quyết sau khi hỏi. | Xác nhận hiểu qua câu áp dụng tiếp theo hoặc tự diễn giải lại có lý do. | "Nhắn AI" hay "AI đã trả lời" chỉ là output (có thể bấm nút sẵn hoặc hỏi lại vì chưa hiểu). Tin hỏi đào sâu và nêu ý riêng là proxy. |
+| Sổ hiểu bài | Người học diễn giải một ý của bài, nhận góp ý, sửa và tự nhớ lại được ý đó. | Diễn giải và áp dụng đúng ý khi ôn lại. | "Mở tab Sổ" chỉ là thao tác xem giao diện. Hiện có bản viết, số lần review, một số bản ôn; chưa có thang chấm chung. |
 
 ## Nhịp tự nhiên
 
